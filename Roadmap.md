@@ -8,10 +8,10 @@ The current target release is: v2.0.0-Alpha.5
 _These are "last call" features, that if pushed from Alpha.5 will go to 2.1_
 
 - [ ] Rollback and `helm rollback` features #1004
-- [ ] Version compatibility checking between client and server #858 #761
-- [ ] Support `dependencies:` in `Chart.yaml` #874
-- [ ] UX improvements for Helm CLI #1196 #1198 #1199
-- [ ] New `index.yaml` format #1197
+- [ ] Version compatibility checking between client and server [#858](https://github.com/kubernetes/helm/issues/858) [#761](https://github.com/kubernetes/helm/issues/761)
+- [ ] Support `dependencies:` in `Chart.yaml` [#874](https://github.com/kubermetes/helm/issues/874)
+- [ ] UX improvements for Helm CLI [#1196](https://github.com/kubernetes/helm/issues/1196) [#1198](https://github.com/kubernetes/helm/issues/1198) [#1199](https://github.com/kubernetes/helm/issues/1199)
+- [ ] New `index.yaml` format [#1197](https://github.com/kubernetes/helm/issues/1197)
 
 
 ## v2.0.0 Beta-1:
@@ -59,7 +59,7 @@ From here, there may be any number of 2.0.x patch-level fixes. Patch releases fo
 
 ## 2.1.0 Alpha.1
 
-- [ ] Ability to support alternate release backends (e.g. to GCP). We don't need to implement one, just allow for the preprocessing as specified in #634
+- [ ] Ability to support alternate release backends (e.g. to GCP). We don't need to implement one, just allow for the preprocessing as specified in [#634](https://github.com/kubernetes/helm/issues/634)
 
 
 ***
