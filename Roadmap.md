@@ -11,7 +11,7 @@ _These are "last call" features, that if pushed from Alpha.5 will go to 2.1_
 - [x] Version compatibility checking between client and server [#858](https://github.com/kubernetes/helm/issues/858) [#761](https://github.com/kubernetes/helm/issues/761)
 - [x] Support `requirements.yaml` [#874](https://github.com/kubernetes/helm/issues/874)
 - [ ] UX improvements for Helm CLI [#1196](https://github.com/kubernetes/helm/issues/1196) [#1198](https://github.com/kubernetes/helm/issues/1198) [#1199](https://github.com/kubernetes/helm/issues/1199)
-- [ ] New `index.yaml` format [#1197](https://github.com/kubernetes/helm/issues/1197)
+- [x] New `index.yaml` format [#1197](https://github.com/kubernetes/helm/issues/1197)
 
 
 ## v2.0.0 Beta-1:
