@@ -1,20 +1,12 @@
 This is the official roadmap for the Kubernetes Helm project. Minor conversation on the roadmap can be handled on [Issue 694](https://github.com/kubernetes/helm/issues/694).
 
 # 2.0.x Roadmap
-The current target release is: v2.0.0-Alpha.5
-
-## v2.0.0 Alpha-5:
-
-_These are "last call" features, that if pushed from Alpha.5 will go to 2.1_
-
-- [x] Rollback and `helm rollback` features #1004
-- [x] Version compatibility checking between client and server [#858](https://github.com/kubernetes/helm/issues/858) [#761](https://github.com/kubernetes/helm/issues/761)
-- [x] Support `requirements.yaml` [#874](https://github.com/kubernetes/helm/issues/874)
-- [x] UX improvements for Helm CLI [#1196](https://github.com/kubernetes/helm/issues/1196) [#1198](https://github.com/kubernetes/helm/issues/1198) [#1199](https://github.com/kubernetes/helm/issues/1199)
-- [x] New `index.yaml` format [#1197](https://github.com/kubernetes/helm/issues/1197)
+The current target release is: v2.0.0-Beta.1
 
 
 ## v2.0.0 Beta-1:
+
+The focus of the Beta lifecycle is eliminating bugs, increasing stability, and improving documentation. To that end, Beta releases will occur when major improvements/fixes are made.
 
 - Chart.yaml format is frozen (no add/remove/update of fields)
 - Chart format is finalized (No fields modified between now and 2.1)
@@ -22,7 +14,7 @@ _These are "last call" features, that if pushed from Alpha.5 will go to 2.1_
 - CLI names are finalized (No command names are modified or removed between now and 3.0, additions are okay)
 - Template rendering of Go templates is finalized (Built-in variables are final, no functions may be deleted)
 - `helm upgrade` and `helm rollback` become stable and predictable
-- Draft of end-to-end documentation is complete
+- [ ] Draft of end-to-end documentation is complete
 
 ## v2.0.0 Beta-N:
 
@@ -67,6 +59,16 @@ From here, there may be any number of 2.0.x patch-level fixes. Patch releases fo
 # Historical Releases
 
 Below are the Kubernetes Helm releases that have already occurred. They are retained here for record-keeping, and they are arranged newest-to-oldest.
+
+## v2.0.0 Alpha-5:
+
+_These are "last call" features, that if pushed from Alpha.5 will go to 2.1_
+
+- [x] Rollback and `helm rollback` features #1004
+- [x] Version compatibility checking between client and server [#858](https://github.com/kubernetes/helm/issues/858) [#761](https://github.com/kubernetes/helm/issues/761)
+- [x] Support `requirements.yaml` [#874](https://github.com/kubernetes/helm/issues/874)
+- [x] UX improvements for Helm CLI [#1196](https://github.com/kubernetes/helm/issues/1196) [#1198](https://github.com/kubernetes/helm/issues/1198) [#1199](https://github.com/kubernetes/helm/issues/1199)
+- [x] New `index.yaml` format [#1197](https://github.com/kubernetes/helm/issues/1197)
 
 2.0.0 Alpha-4:
 
