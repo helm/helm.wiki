@@ -1,24 +1,50 @@
 This is the official roadmap for the Kubernetes Helm project. Minor conversation on the roadmap can be handled on [Issue 694](https://github.com/kubernetes/helm/issues/694).
 
 # 2.0.x Roadmap
-The current target release is: v2.0.0-Beta.1
+The current target release is: v2.0.0
 
 
-## v2.0.0 Beta-1:
+## 2.0.0 Final:
 
-The focus of the Beta lifecycle is eliminating bugs, increasing stability, and improving documentation. To that end, Beta releases will occur when major improvements/fixes are made.
+- Helm is stable, well tested, and documented.
 
-- Chart.yaml format is frozen (no add/remove/update of fields)
-- Chart format is finalized (No fields modified between now and 2.1)
-- Index format is finalized (No fields are modified or removed between now and 3.0, additions are okay)
-- CLI names are finalized (No command names are modified or removed between now and 3.0, additions are okay)
-- Template rendering of Go templates is finalized (Built-in variables are final, no functions may be deleted)
-- `helm upgrade` and `helm rollback` become stable and predictable
-- [ ] Draft of end-to-end documentation is complete
+## 2.0.x Patch Releases
 
-## v2.0.0 Beta-N:
+From here, there may be any number of 2.0.x patch-level fixes. Patch releases follow the constraints of SemVer 2: Only bug fixes that do not alter the API, set of commands. Between client and server, any client patch release should be able to interoperate with any tiller patch release.
 
-- Subsequent beta releases are for fixing existing features, revising decisions, and adding any features that the community feels strongly are required
+# 2.x Roadmap
+
+## 2.1.0 (Decided)
+
+- Plugins: Implement Git-style shell drop-throughs
+- Chart Testing MVP: Create a version of the `helm install --test` feature that will run tests in the cluster
+- Helm documentation: Add `helm docs` command to generate Markdown and Man pages from CLI documentation
+- Namespaces: Allow Tiller to be installed in any namespace (not just kube-system)
+- "Keep" annotation: Allow resource annotations that mark a resource as "keep", to be skipped during `helm delete`.
+
+## 2.2.0 (Open for small additions)
+
+- Diff output: `helm upgrade --diff` can print out a diff view of the changes to be made.
+- Improved developer output: Commands like `helm install` will show better error messages on parse errors.
+- SSL certificate management: Tiller SSL certificates can be managed
+
+## 2.3.0 (Open)
+
+- Chart repository authentication: At least a few basic forms of authentication will be supported for repos 
+
+## Additional 2.x releases
+
+# 3.x Roadmap
+
+This portion of the roadmap is a projection of things that may be added in the indefinite future, and which will definitely break the SemVer compatibility restraints on the 2.x model. It is here for discussion purposes, and does not reflect a finalized roadmap.
+
+- Use a 3rd Party API specifically for Tiller
+
+***
+
+# Historical Releases
+
+Below are the Kubernetes Helm releases that have already occurred. They are retained here for record-keeping, and they are arranged newest-to-oldest.
 
 ## v2.0.0 RC-1:
 
@@ -35,30 +61,17 @@ The focus of the Beta lifecycle is eliminating bugs, increasing stability, and i
   - on-disk layout of $HELM_HOME
   - Protocol for chart repositories
 
-## v2.0.0 RC-N:
+## v2.0.0 Beta-1:
 
-- Incremental release candidates will be cut until major outstanding bugs are fixed. Releases here are bugfix only
+The focus of the Beta lifecycle is eliminating bugs, increasing stability, and improving documentation. To that end, Beta releases will occur when major improvements/fixes are made.
 
-## 2.0.0 Final:
-
-- Helm is stable, well tested, and documented.
-
-## 2.0.x Patch Releases
-
-From here, there may be any number of 2.0.x patch-level fixes. Patch releases follow the constraints of SemVer 2: Only bug fixes that do not alter the API, set of commands. Between client and server, any client patch release should be able to interoperate with any tiller patch release.
-
-# 2.1.x Roadmap
-
-## 2.1.0 Alpha.1
-
-- [ ] Ability to support alternate release backends (e.g. to GCP). We don't need to implement one, just allow for the preprocessing as specified in [#634](https://github.com/kubernetes/helm/issues/634)
-
-
-***
-
-# Historical Releases
-
-Below are the Kubernetes Helm releases that have already occurred. They are retained here for record-keeping, and they are arranged newest-to-oldest.
+- Chart.yaml format is frozen (no add/remove/update of fields)
+- Chart format is finalized (No fields modified between now and 2.1)
+- Index format is finalized (No fields are modified or removed between now and 3.0, additions are okay)
+- CLI names are finalized (No command names are modified or removed between now and 3.0, additions are okay)
+- Template rendering of Go templates is finalized (Built-in variables are final, no functions may be deleted)
+- `helm upgrade` and `helm rollback` become stable and predictable
+- [ ] Draft of end-to-end documentation is complete
 
 ## v2.0.0 Alpha-5:
 
