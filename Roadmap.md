@@ -3,11 +3,6 @@ This is the official roadmap for the Kubernetes Helm project. Minor conversation
 # 2.0.x Roadmap
 The current target release is: v2.0.0
 
-
-## 2.0.0 Final:
-
-- Helm is stable, well tested, and documented.
-
 ## 2.0.x Patch Releases
 
 From here, there may be any number of 2.0.x patch-level fixes. Patch releases follow the constraints of SemVer 2: Only bug fixes that do not alter the API, set of commands. Between client and server, any client patch release should be able to interoperate with any tiller patch release.
@@ -45,6 +40,11 @@ This portion of the roadmap is a projection of things that may be added in the i
 # Historical Releases
 
 Below are the Kubernetes Helm releases that have already occurred. They are retained here for record-keeping, and they are arranged newest-to-oldest.
+
+
+## 2.0.0 Final:
+
+- Helm is stable, well tested, and documented.
 
 ## v2.0.0 RC-1:
 
