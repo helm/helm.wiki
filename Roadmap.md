@@ -11,14 +11,15 @@ From here, there may be any number of 2.0.x patch-level fixes. Patch releases fo
 
 ## 2.1.0 (Decided)
 
+- Kubernetes 1.5 support
 - Plugins: Implement Git-style shell drop-throughs
-- Chart Testing MVP: Create a version of the `helm install --test` feature that will run tests in the cluster
 - Helm documentation: Add `helm docs` command to generate Markdown and Man pages from CLI documentation
 - Namespaces: Allow Tiller to be installed in any namespace (not just kube-system)
 - "Keep" annotation: Allow resource annotations that mark a resource as "keep", to be skipped during `helm delete`.
 
 ## 2.2.0 (Open for small additions)
 
+- Chart Testing MVP: Create a version of the `helm install --test` feature that will run tests in the cluster
 - Diff output: `helm upgrade --diff` can print out a diff view of the changes to be made.
 - Improved developer output: Commands like `helm install` will show better error messages on parse errors.
 - SSL certificate management: Tiller SSL certificates can be managed
