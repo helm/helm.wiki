@@ -1,32 +1,21 @@
 This is the official roadmap for the Kubernetes Helm project. Minor conversation on the roadmap can be handled on [Issue 694](https://github.com/kubernetes/helm/issues/694).
 
-# 2.0.x Roadmap
-The current target release is: v2.0.0
-
-## 2.0.x Patch Releases
-
-From here, there may be any number of 2.0.x patch-level fixes. Patch releases follow the constraints of SemVer 2: Only bug fixes that do not alter the API, set of commands. Between client and server, any client patch release should be able to interoperate with any tiller patch release.
-
 # 2.x Roadmap
 
-## 2.1.0 (Decided)
+## 2.3.0 (Open for small additions)
 
-- Kubernetes 1.5 support
-- Plugins: Implement Git-style shell drop-throughs
-- Helm documentation: Add `helm docs` command to generate Markdown and Man pages from CLI documentation
-- Namespaces: Allow Tiller to be installed in any namespace (not just kube-system)
-- "Keep" annotation: Allow resource annotations that mark a resource as "keep", to be skipped during `helm delete`.
+- Helm authentication and authorization [Proposal](https://github.com/kubernetes/helm/issues/1918)
+- Helm plugin management [tracking issue](https://github.com/kubernetes/helm/issues/1977)
+- Diff output for `helm upgrade` [issue](https://github.com/kubernetes/helm/issues/1781)
+- Chart deprecation [issue](https://github.com/kubernetes/helm/issues/1963)
 
-## 2.2.0 (Open for small additions)
+The definitive source of information is [the milestone](https://github.com/kubernetes/helm/milestone/30)
 
-- Chart Testing MVP: Create a version of the `helm install --test` feature that will run tests in the cluster
-- Diff output: `helm upgrade --diff` can print out a diff view of the changes to be made.
-- Improved developer output: Commands like `helm install` will show better error messages on parse errors.
-- SSL certificate management: Tiller SSL certificates can be managed
+## 2.4.0 (Not finalized)
 
-## 2.3.0 (Open)
-
-- Chart repository authentication: At least a few basic forms of authentication will be supported for repos 
+- Kubernetes 1.6 integration release
+- Pluggable Tiller backends
+- New template functions
 
 ## Additional 2.x releases
 
@@ -42,6 +31,29 @@ This portion of the roadmap is a projection of things that may be added in the i
 
 Below are the Kubernetes Helm releases that have already occurred. They are retained here for record-keeping, and they are arranged newest-to-oldest.
 
+# 2.0.x Roadmap
+The current target release is: v2.0.0
+
+## 2.0.x Patch Releases
+
+From here, there may be any number of 2.0.x patch-level fixes. Patch releases follow the constraints of SemVer 2: Only bug fixes that do not alter the API, set of commands. Between client and server, any client patch release should be able to interoperate with any tiller patch release.
+
+
+
+## 2.2.0
+
+- Chart Testing MVP: Create a version of the `helm install --test` feature that will run tests in the cluster
+- Diff output: `helm upgrade --diff` can print out a diff view of the changes to be made.
+- Improved developer output: Commands like `helm install` will show better error messages on parse errors.
+- SSL certificate management: Tiller SSL certificates can be managed
+
+## 2.1.0
+
+- Kubernetes 1.5 support
+- Plugins: Implement Git-style shell drop-throughs
+- Helm documentation: Add `helm docs` command to generate Markdown and Man pages from CLI documentation
+- Namespaces: Allow Tiller to be installed in any namespace (not just kube-system)
+- "Keep" annotation: Allow resource annotations that mark a resource as "keep", to be skipped during `helm delete`.
 
 ## 2.0.0 Final:
 
