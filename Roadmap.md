@@ -1,4 +1,4 @@
-Note: The Helm team now uses [github milestones](https://github.com/kubernetes/helm/milestones) to track the progress of the project.
+**_Update: The Helm team now uses [github milestones](https://github.com/kubernetes/helm/milestones) to track the progress of the project._**
 
 This is the official roadmap for the Kubernetes Helm project. Minor conversation on the roadmap can be handled on [Issue 694](https://github.com/kubernetes/helm/issues/694). Also roadmap items are tracked via [GitHub milestones](https://github.com/kubernetes/helm/milestones).
 
