@@ -1,4 +1,4 @@
-This is the official roadmap for the Kubernetes Helm project. Minor conversation on the roadmap can be handled on [Issue 694](https://github.com/kubernetes/helm/issues/694).
+This is the official roadmap for the Kubernetes Helm project. Minor conversation on the roadmap can be handled on [Issue 694](https://github.com/kubernetes/helm/issues/694). Also roadmap items are tracked via [GitHub milestones](https://github.com/kubernetes/helm/milestones).
 
 # 2.x Roadmap
 
