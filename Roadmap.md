@@ -25,7 +25,7 @@ The definitive source of information is [the milestone](https://github.com/kuber
 
 This portion of the roadmap is a projection of things that may be added in the indefinite future, and which will definitely break the SemVer compatibility restraints on the 2.x model. It is here for discussion purposes, and does not reflect a finalized roadmap.
 
-- Use a 3rd Party API specifically for Tiller
+- [See open issues with milestone "Upcoming - Major"](https://github.com/kubernetes/helm/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Upcoming+-+Major%22)
 
 ***
 
